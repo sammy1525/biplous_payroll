@@ -1,0 +1,148 @@
+{
+ "actions": [],
+ "autoname": "format:BPL-ADJ-{YYYY}-{MM}-{#####}",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "company",
+  "payroll_month",
+  "summary_section",
+  "total_employees",
+  "total_commission",
+  "total_allowance_already_paid",
+  "total_gross_earnings",
+  "total_deductions",
+  "total_net_pay",
+  "total_employee_nssf",
+  "total_employer_nssf",
+  "total_nssf_payable",
+  "payroll_entry",
+  "employees"
+ ],
+ "fields": [
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "description": "Any date in the payroll month; it is normalized to the first day.",
+   "fieldname": "payroll_month",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Payroll Month",
+   "reqd": 1
+  },
+  {
+   "fieldname": "summary_section",
+   "fieldtype": "Section Break",
+   "label": "Approved Monthly Adjustments"
+  },
+  {
+   "fieldname": "total_employees",
+   "fieldtype": "Int",
+   "label": "Employees",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_commission",
+   "fieldtype": "Currency",
+   "label": "Total Commission",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_allowance_already_paid",
+   "fieldtype": "Currency",
+   "label": "Total Allowances Already Paid",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_gross_earnings",
+   "fieldtype": "Currency",
+   "label": "Total Gross Earnings",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_deductions",
+   "fieldtype": "Currency",
+   "label": "Total Deductions",
+   "read_only": 1
+  },
+  {
+   "bold": 1,
+   "fieldname": "total_net_pay",
+   "fieldtype": "Currency",
+   "label": "Total End-Month Pay",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_employee_nssf",
+   "fieldtype": "Currency",
+   "label": "Total Employee NSSF",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_employer_nssf",
+   "fieldtype": "Currency",
+   "label": "Total Employer NSSF",
+   "read_only": 1
+  },
+  {
+   "bold": 1,
+   "fieldname": "total_nssf_payable",
+   "fieldtype": "Currency",
+   "label": "Total NSSF Payable",
+   "read_only": 1
+  },
+  {
+   "fieldname": "payroll_entry",
+   "fieldtype": "Link",
+   "label": "Payroll Entry",
+   "options": "Payroll Entry",
+   "read_only": 1
+  },
+  {
+   "fieldname": "employees",
+   "fieldtype": "Table",
+   "label": "Employee Adjustments",
+   "options": "Biplous Monthly Payroll Adjustment Employee"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "module": "Biplous Payroll",
+ "name": "Biplous Monthly Payroll Adjustment",
+ "permissions": [
+  {
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "HR Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "payroll_month",
+ "sort_order": "DESC",
+ "states": []
+}

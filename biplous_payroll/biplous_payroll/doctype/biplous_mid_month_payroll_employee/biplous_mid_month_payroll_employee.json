@@ -1,0 +1,246 @@
+{
+ "actions": [],
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "employee",
+  "employee_name",
+  "basic_salary",
+  "overtime_eligible",
+  "physical_workdays",
+  "first_punch",
+  "last_punch",
+  "total_worked_hours",
+  "overtime_hours",
+  "late_minutes",
+  "incomplete_punch_days",
+  "overtime_pay",
+  "leave_pay",
+  "absent_late_deduction",
+  "total_month_pay",
+  "mid_formula_total_money",
+  "mid_basic",
+  "allowance_days",
+  "food_allowance_per_day",
+  "transport_allowance_per_day",
+  "food_allowance",
+  "transport_allowance",
+  "allowance_holdback",
+  "total_amount",
+  "approved_amount",
+  "paid",
+  "payment_reference",
+  "remarks",
+  "salary_slip"
+ ],
+ "fields": [
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Employee",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Employee Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "basic_salary",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Basic Salary",
+   "read_only": 1
+  },
+  {
+   "fieldname": "overtime_eligible",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "OT Eligible",
+   "read_only": 1
+  },
+  {
+   "fieldname": "physical_workdays",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Physical Workdays",
+   "read_only": 1
+  },
+  {
+   "description": "Basic Salary plus Food and Transport Allowances for the editable allowance days.",
+   "fieldname": "mid_formula_total_money",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Mid Formula Total Money",
+   "read_only": 1
+  },
+  {
+   "fieldname": "mid_basic",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "40% Total Money",
+   "read_only": 1
+  },
+  {
+   "fieldname": "first_punch",
+   "fieldtype": "Datetime",
+   "label": "First Punch",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_punch",
+   "fieldtype": "Datetime",
+   "label": "Last Punch",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_worked_hours",
+   "fieldtype": "Float",
+   "label": "Total Worked Hours",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "fieldname": "overtime_hours",
+   "fieldtype": "Float",
+   "label": "Overtime Hours",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "fieldname": "late_minutes",
+   "fieldtype": "Int",
+   "label": "Late Minutes",
+   "read_only": 1
+  },
+  {
+   "fieldname": "incomplete_punch_days",
+   "fieldtype": "Int",
+   "label": "Incomplete Punch Days",
+   "read_only": 1
+  },
+  {
+   "fieldname": "overtime_pay",
+   "fieldtype": "Currency",
+   "label": "Overtime Pay",
+   "read_only": 1
+  },
+  {
+   "fieldname": "leave_pay",
+   "fieldtype": "Currency",
+   "label": "Leave Pay",
+   "read_only": 1
+  },
+  {
+   "fieldname": "absent_late_deduction",
+   "fieldtype": "Currency",
+   "label": "Absent/Late Deduction",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_month_pay",
+   "fieldtype": "Currency",
+   "label": "Total Month Pay",
+   "read_only": 1
+  },
+  {
+   "fieldname": "food_allowance",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Food Allowance",
+   "read_only": 1
+  },
+  {
+   "default": "24",
+   "description": "The simple mid-month formula uses 24 days by default. HR may edit this while the batch is in draft.",
+   "fieldname": "allowance_days",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Allowance Paid Days",
+   "non_negative": 1,
+   "precision": "2",
+   "reqd": 1
+  },
+  {
+   "fieldname": "food_allowance_per_day",
+   "fieldtype": "Currency",
+   "label": "Food Allowance Per Day",
+   "read_only": 1
+  },
+  {
+   "fieldname": "transport_allowance_per_day",
+   "fieldtype": "Currency",
+   "label": "Transport Allowance Per Day",
+   "read_only": 1
+  },
+  {
+   "fieldname": "transport_allowance",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Transport Allowance",
+   "read_only": 1
+  },
+  {
+   "fieldname": "allowance_holdback",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "50% Allowance Deduction",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Suggested Advance",
+   "read_only": 1
+  },
+  {
+   "description": "HR may edit this amount while the parent advance batch is in draft.",
+   "fieldname": "approved_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Approved Advance",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "default": "1",
+   "description": "Only paid advances from a submitted batch are deducted at month end.",
+   "fieldname": "paid",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Paid"
+  },
+  {
+   "fieldname": "payment_reference",
+   "fieldtype": "Data",
+   "label": "Payment Reference"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "HR Remarks"
+  },
+  {
+   "fieldname": "salary_slip",
+   "fieldtype": "Link",
+   "label": "Deducted on Salary Slip",
+   "options": "Salary Slip",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "module": "Biplous Payroll",
+ "name": "Biplous Mid Month Payroll Employee",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

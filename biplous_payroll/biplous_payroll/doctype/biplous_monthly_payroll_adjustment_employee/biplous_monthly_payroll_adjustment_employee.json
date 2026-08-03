@@ -1,0 +1,260 @@
+{
+ "actions": [],
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "employee",
+  "employee_name",
+  "basic_salary",
+  "physical_workdays",
+  "approved_workdays",
+  "overtime_section",
+  "calculated_normal_overtime_minutes",
+  "approved_normal_overtime_minutes",
+  "calculated_weekend_overtime_minutes",
+  "approved_weekend_overtime_minutes",
+  "calculated_holiday_overtime_minutes",
+  "approved_holiday_overtime_minutes",
+  "allowance_section",
+  "calculated_food_allowance",
+  "calculated_transport_allowance",
+  "suggested_allowance_already_paid",
+  "allowance_already_paid",
+  "earning_adjustment_section",
+  "commission",
+  "calculated_commission",
+  "special_transport",
+  "payment_in_lieu_days",
+  "end_month_section",
+  "gross_earnings",
+  "employee_nssf",
+  "employer_nssf",
+  "paye",
+  "lst",
+  "loan_deduction",
+  "mid_month_advance",
+  "total_deductions",
+  "end_month_pay",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Employee",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Employee Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "basic_salary",
+   "fieldtype": "Currency",
+   "label": "Basic Salary",
+   "read_only": 1
+  },
+  {
+   "fieldname": "physical_workdays",
+   "fieldtype": "Float",
+   "label": "Calculated Physical Workdays",
+   "read_only": 1
+  },
+  {
+   "description": "HR may edit the workdays used to calculate Food and Transport Allowances. The calculated physical days remain visible for comparison.",
+   "fieldname": "approved_workdays",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Approved Allowance Workdays",
+   "non_negative": 1,
+   "precision": "2",
+   "reqd": 1
+  },
+  {
+   "fieldname": "overtime_section",
+   "fieldtype": "Section Break",
+   "label": "Calculated and HR-Approved Overtime"
+  },
+  {
+   "fieldname": "calculated_normal_overtime_minutes",
+   "fieldtype": "Int",
+   "label": "Calculated Normal OT Minutes",
+   "read_only": 1
+  },
+  {
+   "fieldname": "approved_normal_overtime_minutes",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Approved Normal OT Minutes",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "calculated_weekend_overtime_minutes",
+   "fieldtype": "Int",
+   "label": "Calculated Weekend OT Minutes",
+   "read_only": 1
+  },
+  {
+   "fieldname": "approved_weekend_overtime_minutes",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Approved Weekend OT Minutes",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "calculated_holiday_overtime_minutes",
+   "fieldtype": "Int",
+   "label": "Calculated Holiday OT Minutes",
+   "read_only": 1
+  },
+  {
+   "fieldname": "approved_holiday_overtime_minutes",
+   "fieldtype": "Int",
+   "label": "Approved Holiday OT Minutes",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "allowance_section",
+   "fieldtype": "Section Break",
+   "label": "Allowances Paid Outside Payroll"
+  },
+  {
+   "fieldname": "calculated_food_allowance",
+   "fieldtype": "Currency",
+   "label": "Calculated Food Allowance",
+   "read_only": 1
+  },
+  {
+   "fieldname": "calculated_transport_allowance",
+   "fieldtype": "Currency",
+   "label": "Calculated Transport Allowance",
+   "read_only": 1
+  },
+  {
+   "fieldname": "suggested_allowance_already_paid",
+   "fieldtype": "Currency",
+   "label": "Suggested Allowance Already Paid",
+   "read_only": 1
+  },
+  {
+   "fieldname": "allowance_already_paid",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Approved Allowance Already Paid",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "earning_adjustment_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Earnings"
+  },
+  {
+   "fieldname": "commission",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "description": "Exceptional manual amount added on top of submitted Biplous Employee Commission records for the month.",
+   "label": "Additional Manual Commission",
+   "non_negative": 1
+  },
+  {
+   "description": "Submitted commission records for the month plus Additional Manual Commission.",
+   "fieldname": "calculated_commission",
+   "fieldtype": "Currency",
+   "label": "Total Commission Earning",
+   "read_only": 1
+  },
+  {
+   "fieldname": "special_transport",
+   "fieldtype": "Currency",
+   "label": "Special Transport",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "payment_in_lieu_days",
+   "fieldtype": "Float",
+   "label": "Payment in Lieu Days",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "end_month_section",
+   "fieldtype": "Section Break",
+   "label": "Calculated End-Month Pay"
+  },
+  {
+   "fieldname": "gross_earnings",
+   "fieldtype": "Currency",
+   "label": "Gross Earnings",
+   "read_only": 1
+  },
+  {
+   "fieldname": "employee_nssf",
+   "fieldtype": "Currency",
+   "label": "Employee NSSF",
+   "read_only": 1
+  },
+  {
+   "fieldname": "employer_nssf",
+   "fieldtype": "Currency",
+   "label": "Employer NSSF",
+   "read_only": 1
+  },
+  {
+   "fieldname": "paye",
+   "fieldtype": "Currency",
+   "label": "PAYE",
+   "read_only": 1
+  },
+  {
+   "fieldname": "lst",
+   "fieldtype": "Currency",
+   "label": "LST",
+   "read_only": 1
+  },
+  {
+   "fieldname": "loan_deduction",
+   "fieldtype": "Currency",
+   "label": "Loan Deduction",
+   "read_only": 1
+  },
+  {
+   "fieldname": "mid_month_advance",
+   "fieldtype": "Currency",
+   "label": "Mid-Month Advance",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_deductions",
+   "fieldtype": "Currency",
+   "label": "Total Deductions",
+   "read_only": 1
+  },
+  {
+   "bold": 1,
+   "fieldname": "end_month_pay",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "End-Month Pay",
+   "read_only": 1
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "HR Remarks"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "module": "Biplous Payroll",
+ "name": "Biplous Monthly Payroll Adjustment Employee",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

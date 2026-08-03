@@ -1,0 +1,152 @@
+{
+ "actions": [],
+ "autoname": "format:BPL-LOAN-{#####}",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "employee",
+  "employee_name",
+  "company",
+  "start_month",
+  "status",
+  "amount_section",
+  "original_amount",
+  "cycles",
+  "monthly_installment",
+  "paid_amount",
+  "outstanding_balance",
+  "cycles_paid",
+  "notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Employee",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "employee.employee_name",
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Employee Name",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "employee.company",
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "description": "Use the first day of the month in which repayment begins.",
+   "fieldname": "start_month",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Repayment Start Month",
+   "reqd": 1
+  },
+  {
+   "default": "Active",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Active\nPaid\nCancelled",
+   "reqd": 1
+  },
+  {
+   "fieldname": "amount_section",
+   "fieldtype": "Section Break",
+   "label": "Repayment"
+  },
+  {
+   "fieldname": "original_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Original Loan Amount",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "description": "Select 1 to 12 monthly repayment cycles.",
+   "fieldname": "cycles",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Repayment Cycles",
+   "reqd": 1
+  },
+  {
+   "fieldname": "monthly_installment",
+   "fieldtype": "Currency",
+   "label": "Monthly Instalment",
+   "read_only": 1
+  },
+  {
+   "fieldname": "paid_amount",
+   "fieldtype": "Currency",
+   "label": "Paid Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "outstanding_balance",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Outstanding Balance",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cycles_paid",
+   "fieldtype": "Int",
+   "label": "Cycles Paid",
+   "read_only": 1
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Notes"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [
+  {
+   "link_doctype": "Biplous Loan Repayment",
+   "link_fieldname": "loan"
+  }
+ ],
+ "module": "Biplous Payroll",
+ "name": "Biplous Employee Loan",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "HR Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "search_fields": "employee,employee_name",
+ "sort_field": "start_month",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "employee_name"
+}
+

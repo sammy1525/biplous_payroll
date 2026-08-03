@@ -1,0 +1,302 @@
+{
+ "actions": [],
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "enabled",
+  "company",
+  "salary_structure",
+  "payroll_accounting_section",
+  "payroll_payable_account",
+  "calculation_section",
+  "standard_working_days",
+  "standard_hours_per_day",
+  "enable_mid_month_payroll",
+  "mid_month_percentage",
+  "mid_month_allowance_days",
+  "late_grace_minutes",
+  "saturday_overtime_after",
+  "normal_overtime_multiplier",
+  "weekend_overtime_multiplier",
+  "holiday_overtime_multiplier",
+  "annual_leave_section",
+  "annual_leave_transport_amount",
+  "annual_leave_transport_divisor",
+  "leave_mapping_section",
+  "sick_leave_type",
+  "annual_leave_type",
+  "official_business_leave_type",
+  "compassionate_leave_type",
+  "maternity_leave_type",
+  "casual_leave_type",
+  "statutory_section",
+  "nssf_employee_rate",
+  "nssf_employer_rate",
+  "lst_month",
+  "holiday_list",
+  "bank_section",
+  "scb_debit_account",
+  "scb_bank_code",
+  "centenary_debit_account"
+ ],
+ "fields": [
+  {
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enable Biplous Payroll"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "salary_structure",
+   "fieldtype": "Link",
+   "label": "Salary Structure",
+   "options": "Salary Structure",
+   "read_only": 1
+  },
+  {
+   "fieldname": "payroll_accounting_section",
+   "fieldtype": "Section Break",
+   "label": "Payroll Accounting"
+  },
+  {
+   "description": "Liability account credited by Payroll Entry for employee net salaries.",
+   "fieldname": "payroll_payable_account",
+   "fieldtype": "Link",
+   "label": "Payroll Payable Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "calculation_section",
+   "fieldtype": "Section Break",
+   "label": "Attendance and Calculation Rules"
+  },
+  {
+   "default": "26",
+   "description": "Fixed company divisor used for absence, overtime, leave, payment in lieu and late calculations.",
+   "fieldname": "standard_working_days",
+   "fieldtype": "Int",
+   "label": "Standard Working Days",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "default": "8",
+   "description": "Fixed company hours per day used for overtime and late calculations.",
+   "fieldname": "standard_hours_per_day",
+   "fieldtype": "Float",
+   "label": "Standard Hours Per Day",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "default": "1",
+   "description": "Generate suggested advances automatically, allow HR to edit them in draft, and deduct only submitted approved advances at month end.",
+   "fieldname": "enable_mid_month_payroll",
+   "fieldtype": "Check",
+   "label": "Enable Mid-Month Salary Advances"
+  },
+  {
+   "default": "40",
+   "depends_on": "eval:doc.enable_mid_month_payroll",
+   "description": "Applied to Basic Salary plus the Food and Transport Allowances for the selected allowance days.",
+   "fieldname": "mid_month_percentage",
+   "fieldtype": "Percent",
+   "label": "Mid-Month Total Money Percentage",
+   "reqd": 1
+  },
+  {
+   "default": "24",
+   "depends_on": "eval:doc.enable_mid_month_payroll",
+   "description": "Daily food and transport rates are multiplied by this editable default to calculate total allowances.",
+   "fieldname": "mid_month_allowance_days",
+   "fieldtype": "Int",
+   "label": "Mid-Month Allowance Days",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "description": "The supplied payroll workbook deducts every completed minute after shift start.",
+   "fieldname": "late_grace_minutes",
+   "fieldtype": "Int",
+   "label": "Late Grace Minutes",
+   "reqd": 1
+  },
+  {
+   "default": "14:00:00",
+   "fieldname": "saturday_overtime_after",
+   "fieldtype": "Time",
+   "label": "Saturday Overtime After",
+   "reqd": 1
+  },
+  {
+   "default": "1.5",
+   "fieldname": "normal_overtime_multiplier",
+   "fieldtype": "Float",
+   "label": "Normal Overtime Multiplier",
+   "reqd": 1
+  },
+  {
+   "default": "2",
+   "fieldname": "weekend_overtime_multiplier",
+   "fieldtype": "Float",
+   "label": "Weekend Overtime Multiplier",
+   "reqd": 1
+  },
+  {
+   "default": "2",
+   "fieldname": "holiday_overtime_multiplier",
+   "fieldtype": "Float",
+   "label": "Holiday Overtime Multiplier",
+   "reqd": 1
+  },
+  {
+   "fieldname": "annual_leave_section",
+   "fieldtype": "Section Break",
+   "label": "Annual Leave"
+  },
+  {
+   "default": "50000",
+   "fieldname": "annual_leave_transport_amount",
+   "fieldtype": "Currency",
+   "label": "Annual Leave Transport Amount",
+   "reqd": 1
+  },
+  {
+   "default": "21",
+   "fieldname": "annual_leave_transport_divisor",
+   "fieldtype": "Int",
+   "label": "Annual Leave Transport Divisor",
+   "reqd": 1
+  },
+  {
+   "fieldname": "leave_mapping_section",
+   "fieldtype": "Section Break",
+   "label": "Approved Leave Type Mapping"
+  },
+  {
+   "fieldname": "sick_leave_type",
+   "fieldtype": "Link",
+   "label": "Sick Leave Type",
+   "options": "Leave Type"
+  },
+  {
+   "fieldname": "annual_leave_type",
+   "fieldtype": "Link",
+   "label": "Annual Leave Type",
+   "options": "Leave Type"
+  },
+  {
+   "fieldname": "official_business_leave_type",
+   "fieldtype": "Link",
+   "label": "Official Business Leave Type",
+   "options": "Leave Type"
+  },
+  {
+   "fieldname": "compassionate_leave_type",
+   "fieldtype": "Link",
+   "label": "Compassionate Leave Type",
+   "options": "Leave Type"
+  },
+  {
+   "fieldname": "maternity_leave_type",
+   "fieldtype": "Link",
+   "label": "Maternity Leave Type",
+   "options": "Leave Type"
+  },
+  {
+   "fieldname": "casual_leave_type",
+   "fieldtype": "Link",
+   "label": "Casual Leave Type",
+   "options": "Leave Type"
+  },
+  {
+   "fieldname": "statutory_section",
+   "fieldtype": "Section Break",
+   "label": "Uganda Statutory Rules"
+  },
+  {
+   "default": "5",
+   "fieldname": "nssf_employee_rate",
+   "fieldtype": "Percent",
+   "label": "NSSF Employee Rate",
+   "reqd": 1
+  },
+  {
+   "default": "10",
+   "fieldname": "nssf_employer_rate",
+   "fieldtype": "Percent",
+   "label": "NSSF Employer Rate",
+   "reqd": 1
+  },
+  {
+   "default": "9",
+   "description": "1 = January and 9 = September.",
+   "fieldname": "lst_month",
+   "fieldtype": "Int",
+   "label": "Annual LST Deduction Month",
+   "reqd": 1
+  },
+  {
+   "fieldname": "holiday_list",
+   "fieldtype": "Link",
+   "label": "Fallback Holiday List",
+   "options": "Holiday List"
+  },
+  {
+   "fieldname": "bank_section",
+   "fieldtype": "Section Break",
+   "label": "Bank Payroll Export"
+  },
+  {
+   "description": "Debit account included on Standard Chartered payroll rows.",
+   "fieldname": "scb_debit_account",
+   "fieldtype": "Data",
+   "label": "Standard Chartered Debit Account"
+  },
+  {
+   "default": "080247",
+   "description": "Bank code included on Standard Chartered payroll rows.",
+   "fieldname": "scb_bank_code",
+   "fieldtype": "Data",
+   "label": "Standard Chartered Bank Code"
+  },
+  {
+   "description": "Debit account included on Centenary payroll rows.",
+   "fieldname": "centenary_debit_account",
+   "fieldtype": "Data",
+   "label": "Centenary Debit Account"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "module": "Biplous Payroll",
+ "name": "Biplous Payroll Settings",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "HR Manager",
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

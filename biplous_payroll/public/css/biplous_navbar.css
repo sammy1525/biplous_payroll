@@ -1,0 +1,44 @@
+#biplous-payroll-quick-access {
+  align-items: center;
+  background: #2563eb;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.2);
+  display: flex;
+  height: 38px;
+  justify-content: center;
+  position: fixed;
+  right: 84px;
+  top: 10px;
+  transition:
+    box-shadow 120ms ease,
+    transform 120ms ease;
+  width: 38px;
+  z-index: 1100;
+}
+
+#biplous-payroll-quick-access:hover {
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.28);
+  transform: translateY(-1px);
+}
+
+#biplous-payroll-quick-access:focus-visible {
+  outline: 3px solid rgba(37, 99, 235, 0.35);
+  outline-offset: 2px;
+}
+
+#biplous-payroll-quick-access img {
+  border-radius: 9px;
+  display: block;
+  height: 100%;
+  width: 100%;
+}
+
+@media (max-width: 767px) {
+  #biplous-payroll-quick-access {
+    height: 34px;
+    right: 62px;
+    top: 8px;
+    width: 34px;
+  }
+}

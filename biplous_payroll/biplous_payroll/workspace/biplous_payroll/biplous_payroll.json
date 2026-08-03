@@ -1,0 +1,438 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"bpl-payroll-heading\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Payroll &amp; Attendance</b></span>\",\"col\":12}},{\"id\":\"bpl-payroll-processing-card\",\"type\":\"card\",\"data\":{\"card_name\":\"Payroll Processing\",\"col\":4}},{\"id\":\"bpl-employee-payments-card\",\"type\":\"card\",\"data\":{\"card_name\":\"Employee Payments\",\"col\":4}},{\"id\":\"bpl-biometric-attendance-card\",\"type\":\"card\",\"data\":{\"card_name\":\"Biometric & Attendance\",\"col\":4}},{\"id\":\"bpl-cards-spacer\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"bpl-masters-heading\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Masters &amp; Reports</b></span>\",\"col\":12}},{\"id\":\"bpl-shift-management-card\",\"type\":\"card\",\"data\":{\"card_name\":\"Shift Management\",\"col\":4}},{\"id\":\"bpl-payroll-reports-card\",\"type\":\"card\",\"data\":{\"card_name\":\"Payroll Reports\",\"col\":4}},{\"id\":\"bpl-masters-setup-card\",\"type\":\"card\",\"data\":{\"card_name\":\"Masters & Setup\",\"col\":4}}]",
+ "doctype": "Workspace",
+ "hide_custom": 0,
+ "icon": "accounting",
+ "is_hidden": 0,
+ "label": "Biplous Payroll",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Payroll Processing",
+   "link_count": 4,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Monthly Payroll Adjustments",
+   "link_count": 0,
+   "link_to": "Biplous Monthly Payroll Adjustment",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Mid-Month Advances",
+   "link_count": 0,
+   "link_to": "Biplous Mid Month Payroll",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Salary Slips",
+   "link_count": 0,
+   "link_to": "Salary Slip",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Payroll Entries",
+   "link_count": 0,
+   "link_to": "Payroll Entry",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Employee Payments",
+   "link_count": 3,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Employee Commissions",
+   "link_count": 0,
+   "link_to": "Biplous Employee Commission",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Employee Loans",
+   "link_count": 0,
+   "link_to": "Biplous Employee Loan",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Loan Repayments",
+   "link_count": 0,
+   "link_to": "Biplous Loan Repayment",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Biometric & Attendance",
+   "link_count": 4,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Biometric Check-ins",
+   "link_count": 0,
+   "link_to": "Employee Checkin",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Attendance Records",
+   "link_count": 0,
+   "link_to": "Attendance",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Daily Attendance Audit",
+   "link_count": 0,
+   "link_to": "Biplous Daily Attendance Report",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Attendance Exceptions",
+   "link_count": 0,
+   "link_to": "Biplous Attendance Exception",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Shift Management",
+   "link_count": 2,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Shift Assignments",
+   "link_count": 0,
+   "link_to": "Shift Assignment",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Shift Types",
+   "link_count": 0,
+   "link_to": "Shift Type",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Payroll Reports",
+   "link_count": 4,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Monthly Payroll Report",
+   "link_count": 0,
+   "link_to": "Biplous Monthly Payroll Report",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Mid-Month Payroll Report",
+   "link_count": 0,
+   "link_to": "Biplous Mid Month Payroll Report",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Bank Payroll Report",
+   "link_count": 0,
+   "link_to": "Biplous Bank Payroll Report",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "NSSF Contribution Report",
+   "link_count": 0,
+   "link_to": "Biplous NSSF Contribution Report",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Masters & Setup",
+   "link_count": 5,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Employees",
+   "link_count": 0,
+   "link_to": "Employee",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Salary Structures",
+   "link_count": 0,
+   "link_to": "Salary Structure",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Salary Structure Assignments",
+   "link_count": 0,
+   "link_to": "Salary Structure Assignment",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Salary Components",
+   "link_count": 0,
+   "link_to": "Salary Component",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Payroll Settings",
+   "link_count": 0,
+   "link_to": "Biplous Payroll Settings",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "module": "Biplous Payroll",
+ "name": "Biplous Payroll",
+ "number_cards": [],
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "HR Manager"
+  },
+  {
+   "role": "System Manager"
+  }
+ ],
+ "shortcuts": [
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Monthly Payroll Adjustments",
+   "link_to": "Biplous Monthly Payroll Adjustment",
+   "type": "DocType"
+  },
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Employee Commissions",
+   "link_to": "Biplous Employee Commission",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "label": "Employee Loans",
+   "link_to": "Biplous Employee Loan",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "label": "Loan Repayments",
+   "link_to": "Biplous Loan Repayment",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Mid-Month Advances",
+   "link_to": "Biplous Mid Month Payroll",
+   "type": "DocType"
+  },
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Salary Slips",
+   "link_to": "Salary Slip",
+   "type": "DocType"
+  },
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Payroll Entries",
+   "link_to": "Payroll Entry",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "label": "Biometric Check-ins",
+   "link_to": "Employee Checkin",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "label": "Attendance Records",
+   "link_to": "Attendance",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "label": "Shift Assignments",
+   "link_to": "Shift Assignment",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "label": "Shift Types",
+   "link_to": "Shift Type",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "label": "Daily Attendance Audit",
+   "link_to": "Biplous Daily Attendance Report",
+   "type": "Report"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "label": "Attendance Exceptions",
+   "link_to": "Biplous Attendance Exception",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "label": "Monthly Payroll Report",
+   "link_to": "Biplous Monthly Payroll Report",
+   "type": "Report"
+  },
+  {
+   "color": "Green",
+   "label": "Mid-Month Payroll Report",
+   "link_to": "Biplous Mid Month Payroll Report",
+   "type": "Report"
+  },
+  {
+   "color": "Green",
+   "label": "Bank Payroll Report",
+   "link_to": "Biplous Bank Payroll Report",
+   "type": "Report"
+  },
+  {
+   "color": "Green",
+   "label": "NSSF Contribution Report",
+   "link_to": "Biplous NSSF Contribution Report",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "Form",
+   "label": "Payroll Settings",
+   "link_to": "Biplous Payroll Settings",
+   "type": "DocType"
+  }
+ ]
+}
